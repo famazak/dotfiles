@@ -60,6 +60,9 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+export HOMEBREW_NO_AUTO_UPDATE=1
+eval "$(/Users/zakfama/.local/bin/mise activate zsh)"
+
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 
