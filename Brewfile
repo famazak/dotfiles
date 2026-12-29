@@ -1,116 +1,120 @@
+tap "asmvik/formulae", "https://github.com/asmvik/homebrew-formulae.git"
 tap "dbt-labs/dbt"
 tap "hashicorp/tap"
-tap "homebrew/bundle"
-tap "homebrew/cask-fonts"
-tap "homebrew/cask-versions"
-tap "homebrew/services"
-tap "koekeishiya/formulae"
-brew "aws-sam-cli"
-brew "awscli"
-brew "bat"
-brew "commitizen"
-brew "docker"
-brew "docker-compose", link: false
+tap "nikitabobko/tap"
+# Debugger for the Go programming language
+brew "delve"
+# Modern, maintained replacement for ls
 brew "eza"
-brew "fzf"
+# Distributed revision control system
 brew "git"
+# Syntax-highlighting pager for git and diff output
 brew "git-delta"
-brew "hugo"
-brew "lazygit"
+# Next-gen compiler infrastructure
 brew "llvm"
+# Free (GNU) replacement for the Pico text editor
 brew "nano"
-brew "neovim"
+# Open-source, cross-platform JavaScript runtime environment
 brew "node"
-brew "pipx"
-brew "postgresql@14"
-brew "pyenv"
-brew "pyenv-virtualenv"
-brew "python@3.9"
-brew "ripgrep"
-brew "starship"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# Version control system designed to be a better CVS
 brew "subversion"
-brew "task"
+# Terminal multiplexer
 brew "tmux"
-brew "zoxide"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# UNIX shell (command interpreter)
 brew "zsh"
-brew "hashicorp/tap/terraform"
-brew "koekeishiya/formulae/skhd"
-brew "koekeishiya/formulae/yabai"
+# AeroSpace is an i3-like tiling window manager for macOS
+cask "nikitabobko/tap/aerospace", trusted: true
+# GPU-accelerated terminal emulator
 cask "alacritty"
+# Application launcher and productivity software
 cask "alfred"
+# Display management tool
 cask "betterdisplay"
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
+# Databases and SQL IDE
 cask "datagrip"
+# Universal database tool and SQL client
+cask "dbeaver-community"
+# Voice and text chat software
 cask "discord"
+# Web browser
 cask "firefox"
-cask "flux"
+# Screen colour temperature controller
+cask "flux-app"
+# Fira patched with Nerd Fonts developer icons
 cask "font-fira-mono-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Narrow monospaced coding typeface with configurable character shapes
 cask "font-iosevka"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
+# HTTP and GraphQL Client
 cask "insomnia"
+# Minimal installer for conda
 cask "miniconda"
+# VPN client for secure internet access and private browsing
 cask "nordvpn"
-cask "notion"
+# Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Collaboration platform for API development
+cask "postman"
+# IDE for professional Python development
 cask "pycharm"
-vscode "almenon.arepl"
+vscode "alefragnani.project-manager"
 vscode "amazonwebservices.aws-toolkit-vscode"
-vscode "bastienboutonnet.vscode-dbt"
-vscode "catppuccin.catppuccin-vsc"
-vscode "catppuccin.catppuccin-vsc-icons"
 vscode "charliermarsh.ruff"
 vscode "christian-kohler.path-intellisense"
-vscode "cstrap.python-snippets"
-vscode "dorzey.vscode-sqlfluff"
-vscode "dotjoshjohnson.xml"
-vscode "dvirtz.parquet-viewer"
+vscode "codezombiech.gitignore"
+vscode "dbaeumer.vscode-eslint"
+vscode "docker.docker"
+vscode "donjayamanne.git-extension-pack"
+vscode "donjayamanne.githistory"
 vscode "eamodio.gitlens"
-vscode "equinusocio.vsc-material-theme-icons"
-vscode "euskadi31.json-pretty-printer"
-vscode "github.vscode-pull-request-github"
+vscode "editorconfig.editorconfig"
+vscode "esbenp.prettier-vscode"
+vscode "firsttris.vscode-jest-runner"
+vscode "golang.go"
 vscode "gruntfuggly.todo-tree"
-vscode "hashicorp.terraform"
-vscode "innoverio.vscode-dbt-power-user"
 vscode "jdinhlife.gruvbox"
+vscode "keifererikson.nightfox"
 vscode "mechatroner.rainbow-csv"
-vscode "mohsen1.prettify-json"
-vscode "ms-azuretools.vscode-docker"
-vscode "ms-python.black-formatter"
+vscode "ms-azuretools.vscode-containers"
 vscode "ms-python.debugpy"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
-vscode "ms-toolsai.jupyter"
-vscode "ms-toolsai.jupyter-keymap"
-vscode "ms-toolsai.jupyter-renderers"
-vscode "ms-toolsai.vscode-jupyter-cell-tags"
-vscode "ms-toolsai.vscode-jupyter-slideshow"
+vscode "ms-python.vscode-python-envs"
 vscode "ms-vscode-remote.remote-containers"
 vscode "ms-vscode-remote.remote-ssh"
 vscode "ms-vscode-remote.remote-ssh-edit"
-vscode "ms-vscode-remote.remote-wsl"
 vscode "ms-vscode.live-server"
 vscode "ms-vscode.remote-explorer"
-vscode "njpwerner.autodocstring"
+vscode "mvllow.rose-pine"
+vscode "nrwl.angular-console"
 vscode "pkief.material-icon-theme"
-vscode "redhat.java"
-vscode "redhat.vscode-commons"
 vscode "redhat.vscode-yaml"
-vscode "sainnhe.gruvbox-material"
 vscode "samuelcolvin.jinjahtml"
+vscode "shakram02.bash-beautify"
 vscode "shd101wyy.markdown-preview-enhanced"
 vscode "sirtori.indenticator"
+vscode "streetsidesoftware.code-spell-checker"
 vscode "usernamehw.errorlens"
-vscode "visualstudioexptteam.intellicode-api-usage-examples"
-vscode "visualstudioexptteam.vscodeintellicode"
-vscode "vscjava.vscode-java-debug"
-vscode "vscjava.vscode-java-dependency"
-vscode "vscjava.vscode-java-pack"
-vscode "vscjava.vscode-java-test"
-vscode "vscjava.vscode-maven"
 vscode "vscode-icons-team.vscode-icons"
 vscode "vscodevim.vim"
 vscode "waderyan.gitblame"
 vscode "wholroyd.jinja"
+vscode "ziyasal.vscode-open-in-github"
+cargo "fd-find"
+uv "commitizen"
+uv "ruff"
+uv "todo-table"
+uv "ty"
+npm "@anthropic-ai/claude-code"
+npm "@dbml/cli"

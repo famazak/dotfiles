@@ -7,7 +7,6 @@
 
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
-export PATH="/usr/local/opt/python/libexec/bin:$PATH"
 export PATH="/Users/zakfama/.local/bin:$PATH"
 export PATH="$PATH:$HOME/scripts/shell"
 
@@ -36,7 +35,7 @@ alias c='clear'
 alias gp='git pull'
 alias gcm='git checkout master'
 alias nb='git checkout -b'
-alias hu='brew update && brew upgrade --greedy && brew bundle dump --file=~/dotfiles/Brewfile --force'
+alias hu='mise upgrade && uv tool upgrade --all && brew update && brew upgrade --cask --greedy && brew bundle dump --file=~/dotfiles/Brewfile --force'
 alias ll='eza --long --header --group --git --modified --color-scale --all --icons'
 alias llt='eza --long --tree --header --group --git --modified --color-scale --all --level=2 --icons'
 export BAT_THEME="base16"
@@ -66,7 +65,7 @@ eval "$(/Users/zakfama/.local/bin/mise activate zsh)"
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+command -v fzf >/dev/null 2>&1 && source <(fzf --zsh)
 
 EDITOR=nvim
 VISUAL=nvim
