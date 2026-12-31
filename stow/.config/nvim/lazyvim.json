@@ -8,6 +8,8 @@
     "lazyvim.plugins.extras.lang.typescript"
   ],
   "install_version": 8,
-  "news": {},
+  "news": {
+    "NEWS.md": "12201"
+  },
   "version": 8
 }
